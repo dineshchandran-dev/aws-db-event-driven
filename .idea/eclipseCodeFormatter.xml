@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="EclipseCodeFormatterProjectSettings">
+    <option name="selectedGlobalProfile">
+      <Settings>
+        <option name="formatter" value="ECLIPSE" />
+        <option name="id" value="1688365558272" />
+        <option name="importOrderConfigFilePath" value="$USER_HOME$/Documents/eclipse-config/Breezeware-eclipse-codestyle-optimize-import-profile.importorder" />
+        <option name="importOrderFromFile" value="true" />
+        <option name="name" value="Breezeware" />
+        <option name="pathToConfigFileJava" value="$USER_HOME$/Documents/eclipse-config/Breezeware-eclipse-codestyle-formatter-profile.xml" />
+        <option name="selectedJavaProfile" value="Java Conventions [built-in] - Breezeware" />
+      </Settings>
+    </option>
+  </component>
+</project>
